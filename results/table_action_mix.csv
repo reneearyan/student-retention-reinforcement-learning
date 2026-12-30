@@ -1,0 +1,6 @@
+,No help,Academic support,Financial support,Wellbeing support
+No help,4.0,0.0,0.0,0.0
+Random,2.387,0.63,0.335,0.648
+Rule-based,3.618,0.165,0.038,0.178
+Q-learning,3.455,0.205,0.055,0.284
+DQN,3.409,0.228,0.051,0.312

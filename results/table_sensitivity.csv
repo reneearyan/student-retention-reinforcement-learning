@@ -1,0 +1,16 @@
+scenario,policy,mean,std
+base,DQN,0.158,0.0013
+base,No help,0.2212,0.0
+base,Q-learning,0.1578,0.0007
+base,Random,0.1765,0.0002
+base,Rule-based,0.1671,0.0
+strong,DQN,0.1318,0.0012
+strong,No help,0.2212,0.0
+strong,Q-learning,0.1312,0.0002
+strong,Random,0.1589,0.0003
+strong,Rule-based,0.1473,0.0
+weak,DQN,0.1858,0.0008
+weak,No help,0.2212,0.0
+weak,Q-learning,0.1864,0.0003
+weak,Random,0.195,0.0001
+weak,Rule-based,0.189,0.0
